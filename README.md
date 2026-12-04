@@ -2,6 +2,10 @@
 
 chromium is a game where you try to escape levels there are currently 7 levels more levels will be added soon and just enjoy.
 
+## games screen shots
+<img width="1273" height="675" alt="image" src="https://github.com/user-attachments/assets/5c948127-f042-4ebc-89ca-d96f503b23dd" />
+
+
 ## Build 
 This game is buid in gadot 
 
